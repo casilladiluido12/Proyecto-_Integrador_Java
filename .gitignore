@@ -1,0 +1,19 @@
+# Variables de entorno locales (no subir credenciales reales)
+.env
+
+# Archivos compilados y drivers JDBC locales
+bin/
+out/
+lib/
+*.class
+*.jar
+
+# Archivos de IDEs y sistema operativo
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
